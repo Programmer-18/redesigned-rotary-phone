@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            --brand-color: #8fbc8f;
+        }
+    
+        .header-section {
+            background-color: black;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bolder;
+            color: var(--brand-color);
+        }
+    </style>
+</head>
+<body>
+    <div class="theme-changer">
+    <button onclick="changeTheme('teal')">Teal Theme</button>
+    <button onclick="changeTheme('salmon')">Salmon Theme</button>
+    <button onclick="resetTheme()">Reset Theme</button>
+    </div>
+    <div class="card">
+        <h2>Changing color of text using CSS properties</h2>
+        <p>The color of the the text below will change</p>
+        <div class="header-section">
+            Section Header
+        </div>
+    </div>
+    <script>
+        function changeTheme(color) {
+            document.documentElement.style.setProperty('--brand-color', color);
+        }
+
+        function resetTheme() {
+            document.documentElement.style.removeProperty('--brand-color');
+        }
+    </script>
+</body>
+</html>
